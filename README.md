@@ -43,7 +43,7 @@ Install from the [Chrome Web Store](#) (link coming soon).
 
 This extension does **not** collect, transmit, or share any personal data. All data is stored locally on your device using Chrome's storage API. No analytics, no tracking, no external servers.
 
-See the full [Privacy Policy](https://gist.github.com/thangk/32fed4bb7197414e486143b88b7aa003).
+See the full [Privacy Policy](PRIVACY.md).
 
 ## Bugs & Feature Requests
 
