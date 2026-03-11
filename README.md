@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/chrome-web-store/v/TODO?label=Chrome%20Web%20Store" alt="Chrome Web Store Version"></a>
-  <a href="#"><img src="https://img.shields.io/chrome-web-store/users/TODO?label=Users" alt="Chrome Web Store Users"></a>
-  <a href="#"><img src="https://img.shields.io/chrome-web-store/rating/TODO" alt="Chrome Web Store Rating"></a>
+  <a href="https://chromewebstore.google.com/detail/linkedin-search-helper/nijpipjfohkmdllmnoenpgpbhnnapgjg"><img src="https://img.shields.io/chrome-web-store/v/nijpipjfohkmdllmnoenpgpbhnnapgjg?label=Chrome%20Web%20Store" alt="Chrome Web Store Version"></a>
+  <a href="https://chromewebstore.google.com/detail/linkedin-search-helper/nijpipjfohkmdllmnoenpgpbhnnapgjg"><img src="https://img.shields.io/chrome-web-store/users/nijpipjfohkmdllmnoenpgpbhnnapgjg?label=Users" alt="Chrome Web Store Users"></a>
+  <a href="https://chromewebstore.google.com/detail/linkedin-search-helper/nijpipjfohkmdllmnoenpgpbhnnapgjg"><img src="https://img.shields.io/chrome-web-store/rating/nijpipjfohkmdllmnoenpgpbhnnapgjg" alt="Chrome Web Store Rating"></a>
   <img src="https://img.shields.io/badge/manifest-v3-blue" alt="Manifest V3">
   <img src="https://img.shields.io/badge/license-proprietary-lightgrey" alt="License">
 </p>
@@ -52,9 +52,13 @@
 - **100% local** -- all data stays in your browser via Chrome's storage API
 - **No tracking** -- zero analytics, zero network requests, zero external servers
 
+## Demo
+
+[![LinkedIn Search Helper Demo](https://img.youtube.com/vi/l1uWeNF8S0c/maxresdefault.jpg)](https://www.youtube.com/watch?v=l1uWeNF8S0c)
+
 ## Install
 
-Install from the [Chrome Web Store](#) (link coming soon).
+Install from the [Chrome Web Store](https://chromewebstore.google.com/detail/linkedin-search-helper/nijpipjfohkmdllmnoenpgpbhnnapgjg).
 
 ## How to Use
 
